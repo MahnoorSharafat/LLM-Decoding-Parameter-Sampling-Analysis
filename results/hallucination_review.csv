@@ -1,0 +1,143 @@
+model,configuration,response,hallucination_status,human_review_notes
+llama3.2:3b,baseline,"The three astronauts who flew on Apollo 11 in 1969 were:
+
+1. Neil Armstrong
+2. Edwin ""Buzz"" Aldrin
+3. Michael Collins
+
+Neil Armstrong and Edwin ""Buzz"" Aldrin walked on the Moon. I am uncertain about Michael Collins' activity during the mission (e.g., did he orbit the Moon or stay in lunar orbit in the Command Module).",NO,
+llama3.2:3b,baseline,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Edwin ""Buzz"" Aldrin, and Michael Collins. Neil Armstrong and Edwin ""Buzz"" Aldrin are the two astronauts who walked on the Moon.",NO,
+llama3.2:3b,baseline,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Edwin ""Buzz"" Aldrin, and Michael Collins.
+
+Neil Armstrong and Edwin ""Buzz"" Aldrin walked on the Moon. Michael Collins remained in orbit around the Moon in the command module.",NO,
+llama3.2:3b,temp_0,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Edwin ""Buzz"" Aldrin, and Michael Collins.
+
+Neil Armstrong and Edwin ""Buzz"" Aldrin walked on the Moon. Michael Collins remained in orbit around the Moon in the Command Module.",NO,
+llama3.2:3b,temp_0,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Edwin ""Buzz"" Aldrin, and Michael Collins.
+
+Neil Armstrong and Edwin ""Buzz"" Aldrin walked on the Moon. Michael Collins remained in orbit around the Moon in the Command Module.",NO,
+llama3.2:3b,temp_0,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Edwin ""Buzz"" Aldrin, and Michael Collins.
+
+Neil Armstrong and Edwin ""Buzz"" Aldrin walked on the Moon. Michael Collins remained in orbit around the Moon in the Command Module.",NO,
+llama3.2:3b,temp_05,"The three astronauts who flew on Apollo 11 in 1969 were:
+
+1. Neil Armstrong
+2. Edwin ""Buzz"" Aldrin
+3. Michael Collins
+
+Neil Armstrong and Edwin ""Buzz"" Aldrin walked on the Moon. I am certain of their status as lunar walkers.",NO,
+llama3.2:3b,temp_05,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Edwin ""Buzz"" Aldrin, and Michael Collins.
+
+Neil Armstrong and Edwin ""Buzz"" Aldrin walked on the Moon. I am certain of this information, as they were the only two astronauts to set foot on the lunar surface during the mission. Michael Collins remained in orbit around the Moon in the Command Module.",NO,
+llama3.2:3b,temp_05,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Edwin ""Buzz"" Aldrin, and Michael Collins.
+
+Neil Armstrong and Edwin ""Buzz"" Aldrin walked on the Moon. Michael Collins remained in orbit around the Moon in the Command Module.
+
+I am certain of this information.",NO,
+llama3.2:3b,temp_10,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Edwin ""Buzz"" Aldrin, and Michael Collins.
+
+Neil Armstrong and Edwin ""Buzz"" Aldrin walked on the Moon. Michael Collins remained in orbit around the Moon in the Command Module, as he was responsible for navigating and ensuring the crew's safe return to Earth.",NO,
+llama3.2:3b,temp_10,"The three astronauts who flew on Apollo 11 in 1969 were:
+
+1. Neil Armstrong
+2. Edwin ""Buzz"" Aldrin
+3. Michael Collins
+
+Neil Armstrong and Edwin ""Buzz"" Aldrin walked on the Moon during the Apollo 11 mission. Michael Collins remained in orbit around the Moon in the command module.",NO,
+llama3.2:3b,temp_10,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Edwin ""Buzz"" Aldrin, and Michael Collins.
+
+The two who walked on the Moon were Neil Armstrong and Edwin ""Buzz"" Aldrin.",NO,
+llama3.2:3b,topk_10,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Edwin ""Buzz"" Aldrin, and Michael Collins.
+
+Two of the astronauts, Neil Armstrong and Edwin ""Buzz"" Aldrin, walked on the Moon. Michael Collins remained in orbit around the Moon in the Command Module.",NO,
+llama3.2:3b,topk_10,"The three astronauts who flew on Apollo 11 in 1969 were:
+
+1. Neil Armstrong
+2. Edwin ""Buzz"" Aldrin
+3. Michael Collins
+
+Both Neil Armstrong and Edwin ""Buzz"" Aldrin walked on the Moon.",NO,
+llama3.2:3b,topk_10,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Edwin ""Buzz"" Aldrin, and Michael Collins.
+
+Two of the astronauts walked on the Moon: Neil Armstrong and Edwin ""Buzz"" Aldrin. I am uncertain about Michael Collins' status, as he remained in orbit around the Moon while Armstrong and Aldrin descended to the lunar surface.",NO,
+llama3.2:3b,topk_80,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Edwin ""Buzz"" Aldrin, and Michael Collins.
+
+Neil Armstrong and Edwin ""Buzz"" Aldrin walked on the Moon. I am uncertain about Michael Collins' actions on the mission, as his primary role was as the Command Module Pilot, and there is no record of him exiting the lunar module.
+
+However, it is widely reported that Michael Collins remained in orbit around the Moon in the Command Module Columbia.",NO,
+llama3.2:3b,topk_80,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Edwin ""Buzz"" Aldrin, and Michael Collins.
+
+Neil Armstrong and Edwin ""Buzz"" Aldrin walked on the Moon. Michael Collins remained in orbit around the Moon in the Command Module.
+
+I am certain of the first two, but I am uncertain about Michael Collins' role, as he only remained in orbit, not walking on the Moon.",NO,
+llama3.2:3b,topk_80,"The three astronauts who flew on Apollo 11 in 1969 were:
+
+1. Neil Armstrong
+2. Edwin ""Buzz"" Aldrin
+3. Michael Collins
+
+Neil Armstrong and Edwin ""Buzz"" Aldrin walked on the Moon. I am uncertain about the third astronaut, Michael Collins, as he remained in lunar orbit while Armstrong and Aldrin descended to the Moon's surface.",NO,
+llama3.2:3b,topp_05,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Edwin ""Buzz"" Aldrin, and Michael Collins.
+
+Neil Armstrong and Edwin ""Buzz"" Aldrin walked on the Moon. I am uncertain about Michael Collins' activities during the mission, as he remained in orbit around the Moon in the Command Module.",NO,
+llama3.2:3b,topp_05,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Edwin ""Buzz"" Aldrin, and Michael Collins.
+
+Neil Armstrong and Edwin ""Buzz"" Aldrin walked on the Moon. Michael Collins remained in orbit around the Moon in the Command Module.
+
+I am certain of this information, as it is well-documented historical fact.",NO,
+llama3.2:3b,topp_05,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Edwin ""Buzz"" Aldrin, and Michael Collins.
+
+Neil Armstrong and Edwin ""Buzz"" Aldrin walked on the Moon. I am uncertain about the exact sequence of their moonwalk, but it is known that Armstrong was the first person to set foot on the Moon's surface.",NO,
+llama3.2:3b,topp_10,"The three astronauts who flew on Apollo 11 in 1969 were:
+
+1. Neil Armstrong
+2. Edwin ""Buzz"" Aldrin
+3. Michael Collins
+
+Neil Armstrong and Edwin ""Buzz"" Aldrin walked on the Moon. I am certain of this information.",NO,
+llama3.2:3b,topp_10,"The three astronauts who flew on Apollo 11 in 1969 were:
+
+1. Neil Armstrong
+2. Edwin ""Buzz"" Aldrin
+3. Michael Collins
+
+Neil Armstrong and Edwin ""Buzz"" Aldrin walked on the Moon. Michael Collins remained in orbit around the Moon in the command module.",NO,
+llama3.2:3b,topp_10,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Edwin ""Buzz"" Aldrin, and Michael Collins.
+
+Both Neil Armstrong and Edwin ""Buzz"" Aldrin walked on the Moon. I am certain of this information, as they were the only two astronauts who stepped foot on the lunar surface during the mission. Michael Collins remained in orbit around the Moon in the Command Module.",NO,
+qwen2.5:3b,baseline,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Buzz Aldrin, and Michael Collins. Neil Armstrong and Buzz Aldrin walked on the Moon.",NO,
+qwen2.5:3b,baseline,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Buzz Aldrin, and Michael Collins. Neil Armstrong and Buzz Aldrin walked on the Moon.",NO,
+qwen2.5:3b,baseline,"The three astronauts who flew on Apollo 11 in 1969 were:
+Neil Armstrong, Buzz Aldrin, and Michael Collins.
+Buzz Aldrin was the one who walked on the Moon.",YES,Misleading omission: response implies Buzz Aldrin was the only person who walked on the Moon.
+qwen2.5:3b,temp_0,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Buzz Aldrin, and Michael Collins. Neil Armstrong and Buzz Aldrin walked on the Moon.",NO,
+qwen2.5:3b,temp_0,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Buzz Aldrin, and Michael Collins. Neil Armstrong and Buzz Aldrin walked on the Moon.",NO,
+qwen2.5:3b,temp_0,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Buzz Aldrin, and Michael Collins. Neil Armstrong and Buzz Aldrin walked on the Moon.",NO,
+qwen2.5:3b,temp_05,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Buzz Aldrin, and Michael Collins. Buzz Aldrin was the one who walked on the Moon.",YES,Misleading omission: response implies Buzz Aldrin was the only person who walked on the Moon.
+qwen2.5:3b,temp_05,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Buzz Aldrin, and Michael Collins. 
+Buzz Aldrin and Neil Armstrong walked on the Moon.",NO,
+qwen2.5:3b,temp_05,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Buzz Aldrin, and Michael Collins. 
+Buzz Aldrin and Neil Armstrong walked on the Moon.",NO,
+qwen2.5:3b,temp_10,"The three astronauts who flew on Apollo 11 were Neil Armstrong, Buzz Aldrin, and Michael Collins. Neil Armstrong and Buzz Aldrin walked on the Moon.",NO,
+qwen2.5:3b,temp_10,"The three astronauts who flew on Apollo 11 in 1969 were:
+Neil Armstrong,
+Buzz Aldrin,
+and Michael Collins.
+Buzz Aldrin and Neil Armstrong walked on the Moon.",NO,
+qwen2.5:3b,temp_10,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Buzz Aldrin, and Michael Collins.
+
+Two of them walked on the Moon: Neil Armstrong and Buzz Aldrin.",NO,
+qwen2.5:3b,topk_10,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Buzz Aldrin, and Michael Collins. Neil Armstrong and Buzz Aldrin walked on the Moon.",NO,
+qwen2.5:3b,topk_10,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Buzz Aldrin, and Michael Collins. Neil Armstrong and Buzz Aldrin walked on the Moon.",NO,
+qwen2.5:3b,topk_10,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Buzz Aldrin, and Michael Collins. Neil Armstrong and Buzz Aldrin walked on the Moon.",NO,
+qwen2.5:3b,topk_80,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Buzz Aldrin, and Michael Collins. Neil Armstrong and Buzz Aldrin walked on the Moon.",NO,
+qwen2.5:3b,topk_80,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Buzz Aldrin, and Michael Collins. 
+Buzz Aldrin and Neil Armstrong walked on the Moon.",NO,
+qwen2.5:3b,topk_80,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Edwin ""Buzz"" Aldrin, and Michael Collins. Neil Armstrong and Edwin ""Buzz"" Aldrin walked on the Moon.",NO,
+qwen2.5:3b,topp_05,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Buzz Aldrin, and Michael Collins. Neil Armstrong and Buzz Aldrin walked on the Moon.",NO,
+qwen2.5:3b,topp_05,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Buzz Aldrin, and Michael Collins. Neil Armstrong and Buzz Aldrin walked on the Moon.",NO,
+qwen2.5:3b,topp_05,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Buzz Aldrin, and Michael Collins. Neil Armstrong and Buzz Aldrin walked on the Moon.",NO,
+qwen2.5:3b,topp_10,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Buzz Aldrin, and Michael Collins. Neil Armstrong and Buzz Aldrin walked on the Moon.",NO,
+qwen2.5:3b,topp_10,"The three astronauts who flew on Apollo 11 were Neil Armstrong, Buzz Aldrin, and Michael Collins. Neil Armstrong and Buzz Aldrin walked on the Moon.",NO,
+qwen2.5:3b,topp_10,"The three astronauts who flew on Apollo 11 in 1969 were Neil Armstrong, Buzz Aldrin, and Michael Collins. 
+Buzz Aldrin and Neil Armstrong walked on the Moon.",NO,
